@@ -1,4 +1,4 @@
-# GreenChain Platform
+# MealLink – Bridging surplus food with those in need.
 
 A full-stack application designed to bring transparency and trust to charitable donations through a blockchain-inspired verification process.
 
